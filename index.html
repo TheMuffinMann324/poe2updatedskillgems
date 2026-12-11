@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 1.0 Updated Skill Gems – Full List</title>
+<meta name="description" content="Every updated skill gem and support gem in Path of Exile 2 1.0, with new values.">
+<style>
+  html, body { margin: 0; height: 100%; background: #0d0b09; color: #d9c7a3; font-family: Georgia, "Times New Roman", serif; }
+  #intro { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; }
+  h1 { font-size: clamp(28px, 5vw, 52px); margin: 0 0 12px; color: #e8c37a; letter-spacing: 1px; text-shadow: 0 0 18px rgba(232,195,122,.35); }
+  p { max-width: 560px; line-height: 1.5; opacity: .85; margin: 0 0 28px; }
+  button { font: inherit; font-size: 20px; padding: 16px 36px; background: linear-gradient(#5a3b1a, #2e1d0c); color: #f3dca6; border: 1px solid #b08a4a; border-radius: 4px; cursor: pointer; }
+  button:hover { filter: brightness(1.25); }
+  #player { position: fixed; inset: 0; background: #000; display: none; }
+  #player iframe { width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+  <div id="intro">
+    <h1>Path of Exile 2 — 1.0 Updated Skill Gems</h1>
+    <p>The complete list of every changed skill gem and support gem in the 1.0 full launch, with old and new values side by side.</p>
+    <button id="go">View the full list</button>
+  </div>
+  <div id="player"></div>
+<script>
+  document.getElementById('go').addEventListener('click', function () {
+    document.getElementById('intro').style.display = 'none';
+    var p = document.getElementById('player');
+    p.style.display = 'block';
+    p.innerHTML = '<iframe src="https://www.youtube.com/embed/L8XbI9aJOXk?autoplay=1&loop=1&playlist=L8XbI9aJOXk&controls=0&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
+  });
+</script>
+</body>
+</html>
